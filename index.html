@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bensheer Shebin | Cybersecurity Portfolio</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Dotted World Map Canvas -->
+  <canvas id="world-canvas"></canvas>
+
+  <!-- Outer Frame -->
+  <div class="poster-frame">
+    
+    <!-- Top Header Bar -->
+    <header class="top-bar">
+      <div class="brand">
+        <span class="corner-icon">◸</span> &gt;&gt;&gt; PORTFOLIO
+      </div>
+      <nav class="nav-links">
+        <a href="#about">LEARN</a>
+        <span>|</span>
+        <a href="#projects">EXPLORE</a>
+        <span>|</span>
+        <a href="#contact" id="top-secure-link">SECURE</a>
+        <span class="corner-icon">◹</span>
+      </nav>
+    </header>
+
+    <!-- Main 3-Column Layout -->
+    <main class="poster-grid">
+      
+      <!-- LEFT COLUMN: Skull, Name, Skills, and Social Links Box -->
+      <section class="col-left">
+        <!-- Radar HUD Skull Image -->
+        <div class="skull-container">
+          <img src="skull2.png" alt="Cybersecurity Radar Skull" class="skull-img" />
+        </div>
+
+        <!-- Name, Subtitle & Animated Motto -->
+        <div class="identity-block">
+          <h1 class="pixel-name">BENSHEER SHEBIN</h1>
+          <p class="subtitle">------ CYBERSECURITY <span class="cursor">█</span> STUDENT ------</p>
+          <p class="tagline">"<span id="typed-text"></span>"</p>
+        </div>
+
+        <!-- Skills Box -->
+        <div id="skills" class="terminal-box">
+          <div class="box-tab">
+            <span class="tab-dots">⋮</span>[ SKILLS ]
+          </div>
+          <div class="skills-grid">
+            <ul>
+              <li>&gt; Ethical Hacking</li>
+              <li>&gt; Network Security</li>
+              <li>&gt; Linux &amp; Kali</li>
+              <li>&gt; SOC &amp; SIEM</li>
+              <li>&gt; Digital Forensics</li>
+              <li>&gt; Penetration Testing</li>
+            </ul>
+            <ul>
+              <li>&gt; Web Security</li>
+              <li>&gt; Threat Analysis</li>
+              <li>&gt; Incident Response</li>
+              <li>&gt; Splunk</li>
+              <li>&gt; Python &amp; Scripting</li>
+              <li>&gt; Cyber Risk</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GitHub, LinkedIn & Contact Box (Placed right under Skills) -->
+        <div id="contact" class="social-box">
+          <a href="https://github.com" target="_blank">[ GitHub ]</a>
+          <a href="https://linkedin.com" target="_blank">[ LinkedIn ]</a>
+          <a href="#" id="open-contact-btn">[ Contact ]</a>
+        </div>
+      </section>
+
+      <!-- CENTER COLUMN: Portrait & About Me Box underneath -->
+      <section class="col-center">
+        <div class="portrait-container">
+          <img src="avatar.png" alt="Bensheer Shebin" class="portrait-img" />
+        </div>
+
+        <!-- About Me Box (Placed right at the bottom of your portrait) -->
+        <div id="about" class="terminal-box center-about-box">
+          <div class="box-tab">
+            <span class="tab-dots">⋮</span>[ ABOUT ME ]
+          </div>
+          <ul class="info-list">
+            <li><span class="label">&gt; Name</span> <span class="colon">:</span> Bensheer Shebin</li>
+            <li><span class="label">&gt; Role</span> <span class="colon">:</span> Cybersecurity Student</li>
+            <li><span class="label">&gt; Passion</span> <span class="colon">:</span> Security &amp; Technology</li>
+            <li><span class="label">&gt; Goal</span> <span class="colon">:</span> Become a Cybersecurity Expert</li>
+            <li><span class="label">&gt; Education</span> <span class="colon">:</span> Learning Never Stops...</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Kali Linux Terminal & Projects -->
+      <section class="col-right">
+        <!-- Interactive Kali Linux Terminal -->
+        <div class="kali-terminal" id="kali-terminal">
+          <div class="kali-header">
+            <span class="kali-title">┌──(root㉿kali)-[~]</span>
+            <span class="kali-controls">_ □ ×</span>
+          </div>
+          <div class="kali-body" id="kali-output">
+            <div class="kali-line">Kali GNU/Linux Rolling [v2026.1]</div>
+            <div class="kali-line">Type <span class="cmd-hint">'help'</span> to navigate portfolio.</div>
+          </div>
+          <div class="kali-input-line">
+            <span class="kali-prompt">└─#&nbsp;</span>
+            <input type="text" id="kali-input" autocomplete="off" spellcheck="false" placeholder="type help..." />
+          </div>
+        </div>
+
+                <!-- Projects & Focus Box (Inventions & Clickable Redirects) -->
+        <div id="projects" class="terminal-box">
+          <div class="box-tab">
+            <span class="tab-dots">⋮</span>[ PROJECTS &amp; FOCUS ]
+          </div>
+          <ul class="project-list">
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Custom Sigma &amp; YARA Rules Engine <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Automated Python Port Scanner <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> SOC Home Lab &amp; Alert Triage <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Splunk Threat Hunting Dashboards <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Web Vulnerability Recon Tool <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Packet Sniffer &amp; Traffic Analyzer <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Phishing URL Detector Script <span class="go-arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank">
+                <span class="box-icon">☐</span> Zero-Day &amp; Malware Research <span class="go-arrow">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Bottom Footer Bar -->
+    <footer class="bottom-bar">
+      <span>- CYBERSECURITY &nbsp;•&nbsp; INNOVATION &nbsp;•&nbsp; A SAFER TOMORROW -</span>
+      <span>- SECURITY IS NOT AN OPTION, IT'S A NECESSITY</span>
+    </footer>
+
+  </div>
+
+  <!-- Terminal Contact & Social Media Pop-up Modal -->
+  <div id="contact-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span>[ ESTABLISH CONNECTION ]</span>
+        <button id="close-contact-btn" class="close-btn">[ X ]</button>
+      </div>
+      <p class="modal-subtitle">&gt; Select a channel to connect with Bensheer Shebin:</p>
+      <ul class="social-links-list">
+        <li>
+          <a href="mailto:shebinbensheer@gmail.com">
+            <span>&gt; Email</span> : shebinbensheer@gmail.com <span class="go-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com" target="_blank">
+            <span>&gt; GitHub</span> : github.com <span class="go-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank">
+            <span>&gt; LinkedIn</span> : Connect on LinkedIn <span class="go-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://instagram.com" target="_blank">
+            <span>&gt; Instagram</span> : Follow on Instagram <span class="go-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com" target="_blank">
+            <span>&gt; X (Twitter)</span> : Follow on X <span class="go-arrow">↗</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
